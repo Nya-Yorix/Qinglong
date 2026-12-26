@@ -23,6 +23,7 @@
 
 ## Other
 
-| APP      | Github                                           |
-| -------- | ------------------------------------------------ |
-| 库街区   | https://github.com/mxyooR/Kuro-autosignin        |
+| APP      | Github                                        |
+| -------- | --------------------------------------------- |
+| 库街区   | https://github.com/mxyooR/Kuro-autosignin     |
+| 哔哩哔哩 | https://github.com/RayWangQvQ/BiliBiliToolPro |
