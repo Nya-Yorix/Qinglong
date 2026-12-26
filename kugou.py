@@ -1,8 +1,3 @@
-"""
-cron: 0 3 * * *
-name: kugou
-new Env('kugou')
-"""
 # 酷狗音乐
 # Powered by 呆呆呆呆
 # 账号变量：kgck（格式：token#userid，多账号分割符：&/新建变量/换行）
