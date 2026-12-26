@@ -1,19 +1,12 @@
+"""
+cron: 0 3 * * *
+name: 夸克网盘
+new Env('夸克网盘')
+"""
 '''
-new Env('夸克自动签到')
-cron: 0 9 * * *
-
-V2版-目前有效
-使用移动端接口修复每日自动签到，移除原有的“登录验证”，参数有效期未知
-
-V1版-已失效
-受大佬 @Cp0204 的仓库项目启发改编
 源码来自 GitHub 仓库：https://github.com/Cp0204/quark-auto-save
 提取“登录验证”“签到”“领取”方法封装到下文中的“Quark”类中
 
-Author: BNDou
-Date: 2024-03-15 21:43:06
-LastEditTime: 2025-11-18 03:49:26
-FilePath: \Auto_Check_In\checkIn_Quark.py
 Description: 
 抓包流程：
     【手机端】
