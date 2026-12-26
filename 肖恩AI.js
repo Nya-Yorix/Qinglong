@@ -1,10 +1,10 @@
-// supxh.xin 每日签到 (肖恩AI 免费API) - JS 版 (Node.js 18+, 零依赖, 多账号)
-// 运行: node 01-AI.js
-//
-// 多账号: 环境变量 SUPXH_ACCOUNTS, 格式: 邮箱1&密码1#邮箱2&密码2
-//   (# 分隔多个账号, & 分隔账号与密码, 密码里不能含 #)
+/**
+ * cron: 0 3 * * *
+ * name: 肖恩AI
+ * new Env('肖恩AI')
+ */
+// 多账号: 环境变量 SUPXH_ACCOUNTS, 格式: 邮箱#密码 &分割多账号
 //   例: a@qq.com#pass123&b@qq.com#pass456
-// 兼容旧变量: 未设置 SUPXH_ACCOUNTS 时回退到 SUPXH_EMAIL / SUPXH_PASS 单账号
 "use strict";
 const fs = require("fs");
 const path = require("path");
@@ -28,13 +28,7 @@ function parseAccounts(raw) {
 }
 
 function getAccounts() {
-  const raw = process.env.SUPXH_ACCOUNTS;
-  if (raw && raw.trim()) return parseAccounts(raw);
-  // 兼容旧的单账号变量
-  if (process.env.SUPXH_EMAIL && process.env.SUPXH_PASS) {
-    return [{ user: process.env.SUPXH_EMAIL.trim(), pass: process.env.SUPXH_PASS }];
-  }
-  return [];
+  return parseAccounts(process.env.SUPXH_ACCOUNTS);
 }
 
 // apiKey 只显示前十位, 其余用星号代替
